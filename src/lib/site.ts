@@ -45,6 +45,7 @@ export const navLinks = [
   { label: "Why Colossal Hub", href: "/why" },
   { label: "Partners", href: "/partners" },
   { label: "Pricing", href: "/pricing" },
+  { label: "Blog", href: "/blog" },
   { label: "About", href: "/about" },
 ];
 

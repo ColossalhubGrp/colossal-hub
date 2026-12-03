@@ -12,6 +12,7 @@ const columns = [
     links: [
       { label: "About", href: "/about" },
       { label: "Why Colossal Hub", href: "/why" },
+      { label: "Blog", href: "/blog" },
       { label: "For accountants", href: "/partners" },
       { label: "Contact", href: "/contact" },
     ],
